@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Эскиз сайта Plashkin мебель</title>
+<link href="https://fonts.googleapis.com/css2?family=Neucha&family=Marck+Script&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#fbfaf7;color:#1d1d1d;font-family:'Neucha',cursive;font-size:19px;line-height:1.35}
+  .wrap{max-width:880px;margin:0 auto;padding:22px 20px 40px}
+  .note{text-align:center;color:#777;font-size:17px;margin-bottom:22px}
+  .box{border:2.5px solid #1d1d1d;border-radius:12px;background:#fff}
+  .btn{display:inline-block;border:2.5px solid #1d1d1d;border-radius:22px;padding:5px 18px;background:#fff;font-size:18px;white-space:nowrap}
+  .btn.dark{background:#1d1d1d;color:#fff}
+  h2{font-family:'Marck Script',cursive;font-weight:400;font-size:40px;text-align:center;margin:56px 0 26px;line-height:1.1}
+  h2:after{content:"";display:block;width:92px;height:3px;background:#1d1d1d;margin:6px auto 0;border-radius:2px}
+  h3{font-family:'Marck Script',cursive;font-weight:400;font-size:28px;line-height:1.15}
+  img{display:block;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.05)}
+  .ph{position:relative;overflow:hidden;border:2.5px solid #1d1d1d;border-radius:12px;background:#fff}
+  .tag{position:absolute;left:10px;top:10px;background:#fff;border:2px solid #1d1d1d;border-radius:8px;padding:1px 9px;font-size:16px}
+  .x{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none' viewBox='0 0 100 100'%3E%3Cpath d='M0 0L100 100M100 0L0 100' stroke='%23bbb' stroke-width='.4' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") center/100% 100% no-repeat}
+
+  header{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:22px}
+  .logo{padding:6px 16px;font-size:22px;white-space:nowrap}
+  nav span{white-space:nowrap}
+  nav{display:flex;gap:22px;font-size:20px}
+
+  .hero{position:relative;height:420px}
+  .hero .card{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(520px,88%);text-align:center;padding:22px 24px}
+  .hero h1{font-family:'Marck Script',cursive;font-weight:400;font-size:42px;line-height:1.1;margin-bottom:8px}
+  .hero p{font-size:19px;margin-bottom:14px}
+  .btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+
+  .four{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:26px}
+  .four .box{text-align:center;padding:14px 10px 16px;font-size:18px}
+  .circle{width:32px;height:32px;border:2.5px solid #1d1d1d;border-radius:50%;margin:0 auto 8px}
+
+  .lead{text-align:center;max-width:600px;margin:-12px auto 24px;color:#444}
+  .proj{display:grid;grid-template-columns:1.6fr 1fr;gap:16px}
+  .proj .side{display:grid;grid-template-rows:202px 202px;gap:16px}
+  .proj .big{height:420px}
+  .three{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
+  .three .box{padding:14px 16px}
+  .three b{display:block;font-weight:400;font-size:15px;letter-spacing:2px;text-transform:uppercase;color:#666;margin-bottom:4px}
+  .three ul{list-style:none}
+  .three li:before{content:"— "}
+  .price{margin:16px auto 0;text-align:center;border:2.5px dashed #1d1d1d;border-radius:12px;padding:10px 16px;max-width:560px;background:#fff}
+
+  .det{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .det .ph{height:250px}
+  .det p{text-align:center;margin-top:8px;font-size:17px;line-height:1.25}
+  .det p span{display:block;font-size:20px}
+
+  .cost{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .cost .box{padding:14px 14px 16px}
+  .cost .n{font-family:'Marck Script',cursive;font-size:30px;line-height:1}
+  .cost h3{font-size:24px;margin:2px 0 4px}
+  .cost p{font-size:17px;color:#333}
+
+  .dirs{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .dirs .ph{height:230px}
+  .dirs p{text-align:center;margin-top:8px;font-size:20px}
+  .dirs small{display:block;font-size:16px;color:#555;line-height:1.25}
+  .works{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .works .ph{height:220px}
+  .works p{text-align:center;margin-top:8px}
+  .works small{display:block;font-size:16px;color:#555;line-height:1.25}
+  .center{text-align:center;margin-top:18px}
+
+  .form{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+  .form p{margin-top:8px}
+  .form .gray{color:#888;font-size:16px;margin-top:12px}
+  .f{display:flex;flex-direction:column;gap:10px}
+  .f div{border:2.5px solid #1d1d1d;border-radius:10px;background:#fff;padding:6px 12px;color:#999}
+  .f .file{border-style:dashed;text-align:center;padding:14px 12px}
+  .f .area{height:70px}
+  .f .chk{border:none;background:none;padding:0;color:#1d1d1d;font-size:16px;display:flex;gap:8px;align-items:center}
+  .f .chk i{width:18px;height:18px;border:2px solid #1d1d1d;border-radius:4px;flex:none;background:#fff}
+
+  .sign{font-size:17px;color:#555;margin:-6px 0 14px}
+  .master{display:grid;grid-template-columns:260px 1fr;gap:26px;align-items:center}
+  .master .face{height:300px}
+  .master h3{margin-bottom:8px}
+  .master .q{font-family:'Marck Script',cursive;font-size:26px;line-height:1.25;margin-bottom:10px}
+  .facts{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+  .facts .box{padding:3px 12px;font-size:17px}
+  .req{max-width:560px;margin:0 auto;padding:16px 20px}
+  .rh{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid #1d1d1d;padding-bottom:8px;margin-bottom:6px}
+  .rh b{font-weight:400;font-size:22px}
+  .rh span{color:#777;font-size:16px}
+  .rr{display:flex;gap:14px;padding:5px 0;border-bottom:1px dashed #bbb}
+  .rr:last-child{border:none}
+  .rr>span:first-child{flex:0 0 110px;color:#777}
+  .thumbs{display:flex;gap:8px}
+  .thumbs i{display:block;width:56px;height:42px;border:2px solid #1d1d1d;border-radius:6px}
+  .gray{color:#888;font-size:16px}
+  footer{margin-top:56px;border-top:3px solid #1d1d1d;padding-top:16px;text-align:center}
+  footer .links{display:flex;gap:26px;justify-content:center;flex-wrap:wrap}
+  footer small{display:block;color:#888;margin-top:8px;font-size:16px}
+
+  @media(max-width:760px){
+    header{flex-wrap:wrap;justify-content:center} nav{gap:14px}
+    .four,.cost,.det,.dirs{grid-template-columns:1fr 1fr}
+    .proj,.three,.works,.form,.master{grid-template-columns:1fr}
+    .proj .big{height:300px} .proj .side{grid-template-rows:200px 200px}
+    .hero{height:460px} .hero h1{font-size:34px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="note">Эскиз сайта «Plashkin мебель». Одна страница, листается сверху вниз</div>
+
+  <header>
+    <div class="box logo">PLASHKIN мебель · Архангельск</div>
+    <nav><span>Что делаем</span><span>Работы</span><span>Стоимость</span><span>Контакты</span></nav>
+    <span class="btn">Прислать фото и размеры</span>
+  </header>
+
+  <section class="ph hero">
+    <img src="img/obereg-2.jpg" alt="Кухня в ЖК Оберег">
+    <span class="tag">ФОТО на весь экран: ваша кухня из ЖК Оберег</span>
+    <div class="box card">
+      <h1>Кухни, шкафы и гардеробные на заказ в Архангельске</h1>
+      <p>Кухни, шкафы-купе и гардеробные по вашим размерам. Архангельск, Северодвинск и область</p>
+      <p class="sign">«Индивидуально и со вкусом. С вниманием к мелочам» · Кирилл Плашкин</p>
+      <div class="btns"><span class="btn dark">Прислать фото и размеры</span><span class="btn">Позвонить Кириллу</span></div>
+    </div>
+  </section>
+
+  <div class="four">
+    <div class="box"><div class="circle"></div>18 лет в мебельном деле</div>
+    <div class="box"><div class="circle"></div>По проекту дизайнера или с нуля</div>
+    <div class="box"><div class="circle"></div>Надежная проверенная фурнитура</div>
+    <div class="box"><div class="circle"></div>Сборка и установка</div>
+  </div>
+
+  <h2>Что мы делаем</h2>
+  <div class="dirs">
+    <div><div class="ph"><img src="img/elena-1.jpg" alt="" style="object-position:60% 50%"></div><p>Кухни<small>для квартиры и загородного дома</small></p></div>
+    <div><div class="ph x"><span class="tag">ФОТО: шкаф-купе</span></div><p>Шкафы-купе<small>от пола до потолка, под нишу</small></p></div>
+    <div><div class="ph"><img src="img/spalnya-1.jpg" alt="" style="object-position:50% 40%"></div><p>Гардеробные<small>открытые системы и перегородки</small></p></div>
+    <div><div class="ph"><img src="img/prihozhaya-1.jpg" alt="" style="object-position:50% 25%"></div><p>Прихожие<small>хранение для всей семьи</small></p></div>
+  </div>
+
+  <h2>Одна работа подробно</h2>
+  <p class="lead">Кухня в ЖК Оберег для Натальи и Виталия. Так на сайте можно рассказать каждый проект</p>
+  <div class="proj">
+    <div class="ph big"><img src="img/obereg-1.jpg" alt=""></div>
+    <div class="side">
+      <div class="ph"><img src="img/obereg-5.jpg" alt="" style="object-position:50% 35%"></div>
+      <div class="ph"><img src="img/obereg-6.jpg" alt="" style="object-position:50% 55%"></div>
+    </div>
+  </div>
+  <div class="three">
+    <div class="box"><b>Задача</b>Наталья пришла с готовым проектом от дизайнера интерьера. Ремонт еще шел, и по ходу работы многое подсказывали и уточняли</div>
+    <div class="box"><b>Что предложили</b><ul><li>крашеные фасады</li><li>раздвижной фартук</li><li>столешница из кварца, мойка под ней</li><li>ящики с высокими бортами</li><li>фурнитура премиум класса</li></ul></div>
+    <div class="box"><b>Что получилось</b>Стильно, красиво и надолго. Теперь встречать гостей и собираться на семейные ужины одно удовольствие</div>
+  </div>
+  <div class="price">Примерная стоимость такой кухни: <b>от … ₽</b> &nbsp;·&nbsp; впишем вашу цифру</div>
+
+  <h2>Кто делает вашу мебель</h2>
+  <div class="master">
+    <div class="ph x face"><span class="tag">ФОТО: Кирилл</span></div>
+    <div>
+      <h3>Кирилл Плашкин, основатель</h3>
+      <p class="q">«Можно ли дарить людям счастье, делая мебель? Я уверен, что да. Я не волшебник, но я постоянно учусь»</p>
+      <p>18 лет в мебельном деле. Каждую готовую работу рассказывает как историю заказчика: с чем пришли, что придумали и как теперь живется с новой мебелью</p>
+      <div class="facts"><span class="box">18 лет опыта</span><span class="box">выставка «Мебель-2024»</span><span class="box">история каждого заказчика</span></div>
+    </div>
+  </div>
+
+  <h2>Решения крупно</h2>
+  <div class="det">
+    <div><div class="ph"><img src="img/obereg-3.jpg" alt="" style="object-position:70% 45%"></div><p><span>Раздвижной фартук</span>панели двигаются по направляющей</p></div>
+    <div><div class="ph"><img src="img/obereg-6.jpg" alt="" style="object-position:40% 50%"></div><p><span>Высокие борта у ящиков</span>ручки сковородок не цепляют соседние дверцы</p></div>
+    <div><div class="ph"><img src="img/obereg-4.jpg" alt="" style="object-position:50% 50%"></div><p><span>Столешница из кварца</span>мойка подклеена снизу</p></div>
+    <div><div class="ph"><img src="img/obereg-5.jpg" alt="" style="object-position:50% 20%"></div><p><span>Крашеные фасады</span>сверху рельеф, снизу рамка</p></div>
+  </div>
+
+  <h2>От чего зависит стоимость</h2>
+  <div class="cost">
+    <div class="box"><div class="n">1</div><h3>Размеры</h3><p>длина, высота, угловая кухня или прямая, до потолка или нет</p></div>
+    <div class="box"><div class="n">2</div><h3>Фасады</h3><p>материал и отделка, краска, рельеф, рамка</p></div>
+    <div class="box"><div class="n">3</div><h3>Столешница</h3><p>из чего сделана и какая мойка</p></div>
+    <div class="box"><div class="n">4</div><h3>Фурнитура</h3><p>петли, ящики, подъемники, подсветка</p></div>
+  </div>
+
+  <h2>Другие работы</h2>
+  <div class="works">
+    <div><div class="ph"><img src="img/zefirka-7.jpg" alt="" style="object-position:50% 60%"></div><p>Кухня «Зефирка»<small>столешница переходит в подоконник, на нем можно сидеть с чаем</small></p></div>
+    <div><div class="ph x"><span class="tag">ВИДЕО: кухня на даче</span></div><p>Кухня в загородный дом<small>изготовили, доставили и установили на дачном участке</small></p></div>
+    <div><div class="ph x"><span class="tag">ВИДЕО: гардеробная Надежды</span></div><p>Гардеробная «Вау»<small>много одежды, обуви и всего остального, удобно и компактно</small></p></div>
+  </div>
+  <div class="center"><span class="btn">Больше работ во ВКонтакте</span></div>
+
+  <h2>Пришлите фото и размеры</h2>
+  <div class="form">
+    <div>
+      <h3>Расскажите, какая мебель нужна</h3>
+      <p>Сфотографируйте помещение, напишите примерные размеры и пожелания.</p>
+      <p>Кирилл посмотрит и с первого сообщения будет обсуждать уже ваш проект.</p>
+      <p class="gray">Заявка с фото сразу приходит вам во ВКонтакте или в Телеграм</p>
+    </div>
+    <div class="f">
+      <div>Ваше имя</div>
+      <div>Телефон</div>
+      <div>Что нужно: кухня, шкаф, гардеробная, другое ▾</div>
+      <div class="file">+ Прикрепить фото помещения</div>
+      <div class="area">Размеры и пожелания</div>
+      <div class="chk"><i></i>Согласен на обработку персональных данных</div>
+      <span class="btn dark" style="align-self:flex-start">Отправить на расчет</span>
+    </div>
+  </div>
+
+  <h2>Так к вам придет заявка</h2>
+  <p class="lead">Человек заполнил форму вечером, а утром у вас уже все, чтобы сразу говорить о проекте</p>
+  <div class="req box">
+    <div class="rh"><b>Новая заявка с сайта</b><span>сообщение во ВКонтакте</span></div>
+    <div class="rr"><span>Имя</span>Анна, Северодвинск</div>
+    <div class="rr"><span>Что нужно</span>угловая кухня</div>
+    <div class="rr"><span>Размеры</span>3,2 м и 2,4 м, потолок 2,7 м</div>
+    <div class="rr"><span>Пожелания</span>светлая, как в ЖК Оберег, ящики вместо дверок внизу</div>
+    <div class="rr"><span>Фото</span><span class="thumbs"><i class="x"></i><i class="x"></i><i class="x"></i></span></div>
+    <div class="rr"><span>Телефон</span>+7 9•• ••• •• ••</div>
+  </div>
+  <p class="gray center">пример заявки, имя и размеры придуманы для показа</p>
+
+  <footer>
+    <div class="links"><span>ВКонтакте</span><span>+7 (950) 254-77-34</span><span>Архангельск, ул. Павла Усова, 45 стр. 2</span></div>
+    <small>© Plashkin мебель · мебель на заказ</small>
+  </footer>
+</div>
+</body>
+</html>
